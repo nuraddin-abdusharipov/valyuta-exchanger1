@@ -1,0 +1,115 @@
+/* src/components/ExchangeRate.css */
+.exchange-rate {
+  margin: 24px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border-radius: 24px;
+  text-align: center;
+}
+
+.rate-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rate-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rate-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.rate-value-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.rate-value {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.rate-value strong {
+  font-size: 1.2rem;
+  color: #ffd700;
+  font-weight: 700;
+}
+
+.rate-arrow {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.4);
+  animation: pulse 2s infinite;
+}
+
+.rate-updated {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.update-icon {
+  font-size: 0.8rem;
+}
+
+.rate-skeleton {
+  padding: 20px;
+}
+
+.skeleton-line {
+  width: 200px;
+  height: 20px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.4; transform: translateX(0); }
+  50% { opacity: 1; transform: translateX(3px) translateX(-3px); }
+}
+
+@media (max-width: 640px) {
+  .rate-value-wrapper {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .rate-arrow {
+    transform: rotate(90deg);
+  }
+}
+/* Add to src/components/ExchangeRate.css */
+.exchange-rate.fallback {
+  background: linear-gradient(135deg, rgba(255, 193, 7, 0.1) 0%, rgba(255, 193, 7, 0.03) 100%);
+  border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.fallback-badge {
+  font-size: 0.7rem;
+  color: #ffc107;
+  margin-left: 8px;
+}
+
+.fallback-note {
+  color: #ffc107 !important;
+}

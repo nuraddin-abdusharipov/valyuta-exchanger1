@@ -1,0 +1,48 @@
+/* src/components/SwapButton.css */
+.swap-button {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.swap-button:hover:not(.disabled) {
+  transform: rotate(180deg) scale(1.1);
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.5);
+}
+
+.swap-button:active:not(.disabled) {
+  transform: rotate(180deg) scale(0.95);
+}
+
+.swap-icon {
+  width: 24px;
+  height: 24px;
+  stroke: #1a1a2e;
+  stroke-width: 2.5;
+}
+
+.swap-button.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .swap-button {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .swap-icon {
+    width: 20px;
+    height: 20px;
+  }
+}

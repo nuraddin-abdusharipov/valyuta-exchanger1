@@ -1,0 +1,112 @@
+/* src/components/CurrencyInput.css */
+.currency-input {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 16px;
+  transition: all 0.3s ease;
+}
+
+.currency-input:hover {
+  background: rgba(0, 0, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+.input-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 12px;
+}
+
+.input-container {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.currency-select-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+
+.currency-select-wrapper:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.currency-flag {
+  font-size: 1.3rem;
+}
+
+.currency-select {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  padding: 4px 0;
+}
+
+.currency-select option {
+  background: #1a1a2e;
+  color: white;
+}
+
+.amount-input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 40px;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  outline: none;
+  transition: all 0.2s ease;
+  text-align: right;
+}
+
+.amount-input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.amount-input.readonly {
+  background: rgba(255, 255, 255, 0.05);
+  color: #a0ffa0;
+  font-weight: 700;
+}
+
+.amount-input::-webkit-inner-spin-button,
+.amount-input::-webkit-outer-spin-button {
+  opacity: 0.5;
+}
+
+.currency-input.disabled {
+  opacity: 0.7;
+}
+
+@media (max-width: 640px) {
+  .input-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .currency-select-wrapper {
+    justify-content: space-between;
+  }
+  
+  .amount-input {
+    text-align: left;
+  }
+}
